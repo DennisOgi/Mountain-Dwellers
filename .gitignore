@@ -1,0 +1,7 @@
+# original brand source files (large) — not needed by the site
+asset/
+.claude/
+.playwright-mcp/
+.vercel/
+.DS_Store
+Thumbs.db
