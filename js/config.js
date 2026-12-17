@@ -23,15 +23,11 @@ window.MD_CONFIG = {
      utcOffset: your time zone offset from UTC, e.g. "+01:00"
      `live: true` gatherings switch the site into "LIVE NOW" mode
      automatically during that time window.                         */
-  utcOffset: "+01:00",                                // ✏️
-  timezoneLabel: "WAT",                               // ✏️
+  utcOffset: "+00:00",
+  timezoneLabel: "GMT",
   services: [
-    { name: "Sunday Worship",  day: 0, start: "09:00", end: "11:30", live: true,
-      note: "Worship, the Word & the table" },                        // ✏️
-    { name: "Prayer O'Clock",  day: 3, start: "18:00", end: "19:30", live: true,
-      note: "Midweek prayer & intercession" },                        // ✏️
-    { name: "Bible Study",     day: 5, start: "18:00", end: "19:00", live: false,
-      note: "Going deeper, together" },                               // ✏️
+    { name: "Sunday Service",  day: 0, start: "07:00", end: "08:00", live: true,
+      note: "Worship, prayer & the Word" },
   ],
 
   /* ---------------- Live streaming ----------------
@@ -76,9 +72,9 @@ window.MD_CONFIG = {
   /* ---------------- Giving ----------------
      Each entry becomes a card with one-tap "copy" buttons.          */
   giving: {
-    note: "Please use your name and purpose (e.g. “Tithe”, “Offering”, “Building”) as the transfer reference.",
+    note: "Please use your name and “Donation” as the transfer reference.",
     accounts: [
-      { label: "Tithes & Offerings", bank: "Bank Name", accountName: "Mountain Dwellers",
+      { label: "Donations", bank: "Bank Name", accountName: "Mountain Dwellers",
         accountNumber: "0000000000", currency: "Local currency", extra: [] },            // ✏️
       { label: "Building & Missions", bank: "Bank Name", accountName: "Mountain Dwellers",
         accountNumber: "0000000000", currency: "Local currency", extra: [] },            // ✏️
@@ -88,9 +84,15 @@ window.MD_CONFIG = {
     ],
   },
 
+  /* ---------------- Book ---------------- */
+  book: {
+    buyUrl: "https://www.barnesandnoble.com/w/living-walking-and-talking-seed-stanley-chinedu-ezeokoye/1113636963",
+  },
+
   socials: {
     youtube: "https://www.youtube.com/",              // ✏️
     facebook: "https://www.facebook.com/",            // ✏️
     instagram: "https://www.instagram.com/",          // ✏️
+    tiktok: "https://www.tiktok.com/",                // ✏️ e.g. https://www.tiktok.com/@mountaindwellers
   },
 };

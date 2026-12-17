@@ -58,7 +58,7 @@
   addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 
   /* ------------------------------------------------ altitude rail + active link */
-  const sections = ['top', 'highest', 'live', 'sermons', 'gather', 'give'].map((id) => document.getElementById(id)).filter(Boolean);
+  const sections = ['top', 'highest', 'about', 'live', 'sermons', 'book', 'gather', 'give'].map((id) => document.getElementById(id)).filter(Boolean);
   const rail = $('.rail'), railFill = $('.rail__fill'), altEl = $('[data-alt]'), stops = $$('.rail__stops li');
   const SUMMIT = 2828; // metres — a little nod to Mount Hermon (2,814 m) & Psalm 133
   function onScrollRail() {
@@ -265,8 +265,8 @@
 
   const DEMO = [
     ['The Highest Place', 'Ascent', 'Isaiah 2:1-5', 52], ['I Will Lift Up Mine Eyes', 'Ascent', 'Psalm 121', 47],
-    ['Who May Ascend?', 'Ascent', 'Psalm 24', 44], ['Prayers Rising as Incense', "Prayer O'Clock", 'Psalm 141:2', 38],
-    ['The Upper Room', "Prayer O'Clock", 'Acts 1:12-14', 41], ['When Heaven Answers by Fire', "Prayer O'Clock", '1 Kings 18', 55],
+    ['Who May Ascend?', 'Ascent', 'Psalm 24', 44], ['Prayers Rising as Incense', 'Upper Room', 'Psalm 141:2', 38],
+    ['The Upper Room', 'Upper Room', 'Acts 1:12-14', 41], ['When Heaven Answers by Fire', 'Upper Room', '1 Kings 18', 55],
     ['A City Set on a Hill', 'Kingdom Come', 'Matthew 5:14-16', 46], ['Thy Kingdom Come', 'Kingdom Come', 'Matthew 6:9-13', 49],
     ['All Nations Shall Flow', 'Kingdom Come', 'Micah 4:1-2', 43], ['Dwelling in the Secret Place', 'Dwelling Place', 'Psalm 91', 51],
     ['One Thing Have I Desired', 'Dwelling Place', 'Psalm 27:4', 39], ['Transfigured on the Mountain', 'Dwelling Place', 'Matthew 17:1-9', 48],
