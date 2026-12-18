@@ -26,7 +26,7 @@ window.MD_CONFIG = {
   utcOffset: "+00:00",
   timezoneLabel: "GMT",
   services: [
-    { name: "Sunday Service",  day: 0, start: "07:00", end: "08:00", live: true,
+    { name: "Sunday Service",  day: 0, start: "19:00", end: "20:00", live: true,
       note: "Worship, prayer & the Word" },
   ],
 
